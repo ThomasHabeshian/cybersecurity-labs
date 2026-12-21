@@ -1,6 +1,6 @@
 # Lab 04: Fileless Meterpreter Upgrade & In-Memory Process Migration
 
-📄 **[View Full Lab Report (PDF)](./Fileless_Meterpreter_Migration.pdf)**
+📄 **[View Full Lab Report (PDF)](./Fileless-Meterpreter-Migration.pdf)**
 
 ## Objective
 Upgrade a session to Meterpreter without dropping a binary to disk by using a PowerShell reflection payload (`psh-reflection`), executing it entirely in memory, and migrating the session into a stable Windows system process.

@@ -1,6 +1,6 @@
 # Lab 01: Windows SMB EternalBlue (MS17-010) Exploitation
 
-📄 **[View Full Lab Report (PDF)](<./Windows 7.pdf>)**
+📄 **[View Full Lab Report (PDF)](<./Windows7-EternalBlue.pdf>)**
 
 ## Objective
 Perform local network discovery and port scanning against a Windows 10 target, confirm the MS17-010 (EternalBlue) SMBv1 vulnerability, and exploit it using FuzzBunch and DoublePulsar to achieve remote code execution.

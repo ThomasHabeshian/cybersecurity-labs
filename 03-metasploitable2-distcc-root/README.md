@@ -1,6 +1,6 @@
 # Lab 03: Metasploitable 2 — Distcc Daemon to Root Privilege Escalation
 
-📄 **[View Full Lab Report (PDF)](<./Metasploitable 2.pdf>)**
+📄 **[View Full Lab Report (PDF)](<./Metasploitable2-Distcc-Root.pdf>)**
 
 ## Objective
 Identify the vulnerable `distcc` service on Metasploitable 2, obtain a `daemon` command shell, enumerate the legacy Linux 2.6 kernel, exploit the udev/netlink local privilege escalation (`8572.c`), and gain `root` access.
