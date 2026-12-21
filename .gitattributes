@@ -1,0 +1,4 @@
+@"
+# Treat PDFs as binary so Git does not attempt text diff/normalization
+*.pdf binary
+"@ | Out-File -Encoding ASCII .gitattributes
