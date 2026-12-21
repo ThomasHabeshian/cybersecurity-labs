@@ -1,6 +1,6 @@
 # Lab 02: Windows SMB Brute-Force & Privilege Escalation
 
-📄 **[View Full Lab Report (PDF)](./Quiz2-SMB-Brute-Force-PrivEsc.pdf)**
+📄 **[View Full Lab Report (PDF)](<./Windows 10.pdf>)**
 
 ## Objective
 Enumerate a Windows 10 target, brute-force SMB credentials, gain initial access, bypass Windows Defender exclusions, enable RDP, establish persistence, and escalate privileges from a low-privileged user (`tia`) to `Administrator` and `NT AUTHORITY\SYSTEM`.

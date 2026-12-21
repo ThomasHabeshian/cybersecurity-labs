@@ -6,32 +6,29 @@ Hands-on penetration testing, exploitation, and post-exploitation labs performed
 
 ---
 
-## Labs Included
+## Labs
 
-| # | Lab | Target | Key Techniques |
-|---|-----|--------|----------------|
-| 01 | [Windows SMB EternalBlue (MS17-010)](./01-windows-smb-eternalblue/) | Windows 10 | Bettercap, Nmap NSE, FuzzBunch, DoublePulsar, SMBv1 RCE |
-| 02 | [Windows SMB Bruteforce & Privilege Escalation](./02-windows-smb-bruteforce-privesc/) | Windows 10 | Hydra SMB brute-force, Metasploit PsExec, Defender exclusions, RDP, Registry persistence, `run_as`, PsExec64 → SYSTEM |
-| 03 | [Metasploitable 2 Distcc → Root](./03-metasploitable2-distcc-root/) | Metasploitable 2 (Ubuntu 8.04) | Distcc daemon shell, kernel 2.6 udev exploit (`8572.c`), cron persistence |
-| 04 | [Fileless Meterpreter & Process Migration](./04-fileless-meterpreter-migration/) | Windows 10 | PowerShell reflection (`psh-reflection`), in-memory execution, process migration |
-| 05 | [Hoaxshell, AMSI Bypass & C# Loader](./05-hoaxshell-amsi-loader/) | Windows 10 | HTTP C2, SMB PowerShell obfuscation, XOR shellcode, C# loader, AMSI patch, Scheduled Task persistence, `svchost.exe` migration |
-
----
-
-## Core Tools & Technologies
-
-- **Reconnaissance:** Bettercap, Nmap, NSE scripts, Searchsploit
-- **Exploitation:** Metasploit Framework, FuzzBunch / DoublePulsar, Hydra, Distcc exploit (`exploit/unix/misc/distcc_exec`)
-- **Payload Generation:** `msfvenom` (EXE, raw shellcode, `psh-reflection`, ELF), Crunch
-- **Post-Exploitation:** Meterpreter, `run_as`, PsExec64, PowerShell reflection, `schtasks`, crontab
-- **Operating Systems:** Kali Linux, Windows 10, Ubuntu 8.04 (Metasploitable 2)
+| # | Lab | Target | Full Report |
+|---|-----|--------|-------------|
+| 01 | **Windows SMB EternalBlue (MS17-010)** | Windows 7 | [View PDF](<./01-windows-smb-eternalblue/Windows 7.pdf>) |
+| 02 | **SMB Brute-Force & Windows Privilege Escalation** | Windows 10 | [View PDF](<./02-windows-smb-bruteforce-privesc/Windows 10.pdf>) |
+| 03 | **Metasploitable 2: Distcc Daemon to Root** | Metasploitable 2 | [View PDF](<./03-metasploitable2-distcc-root/Metasploitable 2.pdf>) |
+| 04 | **Fileless Meterpreter & Process Migration** | Windows 10 | [View PDF](./04-fileless-meterpreter-migration/Fileless_Meterpreter_Migration.pdf) |
 
 ---
 
-## Defensive Themes Across the Labs
+## Tools & Technologies
 
-1. **Legacy Protocol Removal:** Disable SMBv1 and patch MS17-010.
-2. **Credential Hygiene:** Enforce strong passwords, account lockout policies, and remove default/weak administrator passwords.
-3. **Least Privilege & Segmentation:** Do not reuse administrator credentials over SMB; restrict SMB (445), RDP (3389), and Distcc (3632) to trusted hosts.
-4. **Endpoint Hardening:** Enable AMSI, PowerShell Script Block Logging, Constrained Language Mode, and WDAC/AppLocker to reduce fileless execution and in-memory loader abuse.
-5. **Persistence Monitoring:** Audit Registry `Run` keys, Scheduled Tasks (`ONSTART`), `/tmp` binaries, and user crontabs.
+- **Reconnaissance:** Bettercap, Nmap, NSE, Searchsploit
+- **Exploitation:** Metasploit Framework, FuzzBunch / DoublePulsar, Hydra, Distcc exploit
+- **Payloads & Post-Exploitation:** `msfvenom`, Meterpreter, PowerShell reflection, PsExec64, `run_as`, cron / registry persistence
+- **Operating Systems:** Kali Linux, Windows 10, Ubuntu 8.04
+
+---
+
+## Defensive Themes Across Labs
+
+- Disable legacy protocols (SMBv1) and patch critical RCE vulnerabilities (MS17-010).
+- Enforce strong password policies and account lockouts to prevent SMB brute-force.
+- Restrict lateral movement ports (445, 3389, 3632) and remove unnecessary services.
+- Monitor persistence mechanisms (Registry Run keys, crontabs, `/tmp` binaries) and in-memory process injection.
