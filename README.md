@@ -14,7 +14,7 @@ Hands-on penetration testing, exploitation, and post-exploitation labs performed
 | 02 | **SMB Brute-Force & Windows Privilege Escalation** | Windows 10 | [View PDF](./02-windows-smb-bruteforce-privesc/Windows10-SMB-PrivEsc.pdf) |
 | 03 | **Metasploitable 2: Distcc Daemon to Root** | Metasploitable 2 | [View PDF](./03-metasploitable2-distcc-root/Metasploitable2-Distcc-Root.pdf) |
 | 04 | **Fileless Meterpreter & Process Migration** | Windows 10 | [View PDF](./04-fileless-meterpreter-migration/Fileless-Meterpreter-Migration.pdf) |
-
+| 05 | **Metasploitable 2: Multi-Service Penetration Test (Capstone)** | Metasploitable 2 | [View PDF](./05-metasploitable2-multi-service-pentest/Metasploitable2-Multi-Service-Pentest.pdf) · [Markdown](./05-metasploitable2-multi-service-pentest/Metasploitable2-Multi-Service-Pentest.md) |
 ---
 
 ## Tools & Technologies
