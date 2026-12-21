@@ -1,0 +1,23 @@
+# Executables / Payloads
+*.exe
+*.dll
+*.bin
+*.elf
+*.ps1
+*.sh
+*.pyc
+
+# Compiled exploit artifacts
+exploit
+sun
+run
+
+# Wordlists & creds
+users.txt
+pass.txt
+*.lst
+*.dict
+
+# OS noise
+.DS_Store
+Thumbs.db
