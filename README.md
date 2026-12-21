@@ -10,10 +10,10 @@ Hands-on penetration testing, exploitation, and post-exploitation labs performed
 
 | # | Lab | Target | Full Report |
 |---|-----|--------|-------------|
-| 01 | **Windows SMB EternalBlue (MS17-010)** | Windows 7 | [View PDF](<./01-windows-smb-eternalblue/Windows 7.pdf>) |
-| 02 | **SMB Brute-Force & Windows Privilege Escalation** | Windows 10 | [View PDF](<./02-windows-smb-bruteforce-privesc/Windows 10.pdf>) |
-| 03 | **Metasploitable 2: Distcc Daemon to Root** | Metasploitable 2 | [View PDF](<./03-metasploitable2-distcc-root/Metasploitable 2.pdf>) |
-| 04 | **Fileless Meterpreter & Process Migration** | Windows 10 | [View PDF](./04-fileless-meterpreter-migration/Fileless_Meterpreter_Migration.pdf) |
+| 01 | **Windows SMB EternalBlue (MS17-010)** | Windows 7 | [View PDF](./01-windows-smb-eternalblue/Windows7-EternalBlue.pdf) |
+| 02 | **SMB Brute-Force & Windows Privilege Escalation** | Windows 10 | [View PDF](./02-windows-smb-bruteforce-privesc/Windows10-SMB-PrivEsc.pdf) |
+| 03 | **Metasploitable 2: Distcc Daemon to Root** | Metasploitable 2 | [View PDF](./03-metasploitable2-distcc-root/Metasploitable2-Distcc-Root.pdf) |
+| 04 | **Fileless Meterpreter & Process Migration** | Windows 10 | [View PDF](./04-fileless-meterpreter-migration/Fileless-Meterpreter-Migration.pdf) |
 
 ---
 
